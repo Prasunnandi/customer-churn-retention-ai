@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  churn-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8002:8002"
+    environment:
+      - PORT=8002
+    restart: always
+
+  churn-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3006:80"
+    depends_on:
+      - churn-backend
+    restart: always

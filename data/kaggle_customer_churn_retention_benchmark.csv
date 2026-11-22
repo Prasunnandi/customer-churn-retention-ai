@@ -1,0 +1,8 @@
+customer_id,company_name,industry,mrr_usd,tenure_months,contract_type,support_tickets_30d,usage_decline_pct,nps_score,churn_risk_pct,risk_tier,clv_usd,primary_risk_driver,prescribed_playbook
+CUST-SaaS-101,AcroCloud Technologies,FinTech SaaS,8400.00,18,Annual,12,38.5,4,82.4,CRITICAL,151200.00,Support Escalation & API Error Spikes,Executive CS Outreach & Dedicated Solutions Engineer
+CUST-SaaS-104,Starlight Analytics,HealthTech,4200.00,6,Monthly,7,45.2,5,76.8,CRITICAL,25200.00,Sharp Platform Usage Decline (-45%),In-App Re-Engagement Campaign & 20% Annual Contract Offer
+CUST-SaaS-122,Nexus Supply Chain AI,Logistics,12500.00,32,Annual,2,4.1,9,8.5,HEALTHY,400000.00,Nominal High-Usage Cohort,Automated Upsell to Enterprise Multi-Region Cluster
+CUST-SaaS-135,FinVantage Capital,Investment Banking,19800.00,14,Annual,9,28.0,6,64.2,HIGH_RISK,277200.00,Unresolved Integration Tickets & License Seat Under-utilization,Quarterly Business Review (QBR) & On-Site Training
+CUST-SaaS-150,HyperScale E-Commerce,Retail,3100.00,24,Monthly,1,12.0,8,18.4,LOW_RISK,74400.00,Normal Seasonal Fluctuation,Product Adoption Newsletter & Feature Spotlight
+CUST-SaaS-188,Zenith Media Studio,Digital Agencies,1850.00,4,Monthly,6,52.0,3,89.1,CRITICAL,7400.00,High NPS Dissatisfaction & Low Daily Active Users,Urgent Account Manager Call & 30-Day Billing Credit
+CUST-SaaS-210,OmniRetail Logistics,Wholesale & Distribution,9400.00,29,Annual,3,2.5,9,6.2,HEALTHY,272600.00,High Retention Anchor Account,Invite to Customer Advisory Board & Beta Program
