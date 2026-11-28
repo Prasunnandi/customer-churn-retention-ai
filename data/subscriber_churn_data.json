@@ -1,0 +1,381 @@
+{
+  "datasetName": "Enterprise & Telecom Subscriber Churn & Support Telemetry Benchmark",
+  "totalSubscribers": 7,
+  "atRiskSubscribersCount": 4,
+  "aggregateMrrAtRiskUsd": 34250.0,
+  "subscribers": [
+    {
+      "customerId": "CUST-SaaS-101",
+      "companyName": "AcroCloud Technologies",
+      "industry": "FinTech SaaS",
+      "mrrUsd": 8400.0,
+      "annualContractValueUsd": 100800.0,
+      "tenureMonths": 18,
+      "contractType": "Annual",
+      "supportTickets30d": 12,
+      "usageDeclinePct": 38.5,
+      "npsScore": 4,
+      "churnRiskScorePct": 82.4,
+      "riskTier": "CRITICAL",
+      "clvUsd": 151200.0,
+      "primaryRiskDriver": "Support Escalation & API Error Spikes",
+      "prescribedRetentionPlaybook": "Executive CS Outreach & Dedicated Solutions Engineer",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-126225"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-877572"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-388389"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-356787"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-334053"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 8400.0,
+          "status": "PAID",
+          "invoiceId": "INV-246316"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-104",
+      "companyName": "Starlight Analytics",
+      "industry": "HealthTech",
+      "mrrUsd": 4200.0,
+      "annualContractValueUsd": 50400.0,
+      "tenureMonths": 6,
+      "contractType": "Monthly",
+      "supportTickets30d": 7,
+      "usageDeclinePct": 45.2,
+      "npsScore": 5,
+      "churnRiskScorePct": 76.8,
+      "riskTier": "CRITICAL",
+      "clvUsd": 25200.0,
+      "primaryRiskDriver": "Sharp Platform Usage Decline (-45%)",
+      "prescribedRetentionPlaybook": "In-App Re-Engagement Campaign & 20% Annual Contract Offer",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-809570"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-876646"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-671858"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-191161"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-719176"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 4200.0,
+          "status": "PAID",
+          "invoiceId": "INV-542417"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-122",
+      "companyName": "Nexus Supply Chain AI",
+      "industry": "Logistics",
+      "mrrUsd": 12500.0,
+      "annualContractValueUsd": 150000.0,
+      "tenureMonths": 32,
+      "contractType": "Annual",
+      "supportTickets30d": 2,
+      "usageDeclinePct": 4.1,
+      "npsScore": 9,
+      "churnRiskScorePct": 8.5,
+      "riskTier": "HEALTHY",
+      "clvUsd": 400000.0,
+      "primaryRiskDriver": "Nominal High-Usage Cohort",
+      "prescribedRetentionPlaybook": "Automated Upsell to Enterprise Multi-Region Cluster",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-133326"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-131244"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-198246"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-329258"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-343962"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 12500.0,
+          "status": "PAID",
+          "invoiceId": "INV-629903"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-135",
+      "companyName": "FinVantage Capital",
+      "industry": "Investment Banking",
+      "mrrUsd": 19800.0,
+      "annualContractValueUsd": 237600.0,
+      "tenureMonths": 14,
+      "contractType": "Annual",
+      "supportTickets30d": 9,
+      "usageDeclinePct": 28.0,
+      "npsScore": 6,
+      "churnRiskScorePct": 64.2,
+      "riskTier": "HIGH_RISK",
+      "clvUsd": 277200.0,
+      "primaryRiskDriver": "Unresolved Integration Tickets & License Seat Under-utilization",
+      "prescribedRetentionPlaybook": "Quarterly Business Review (QBR) & On-Site Training",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-731262"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-127824"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-688508"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-308496"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-850800"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 19800.0,
+          "status": "PAID",
+          "invoiceId": "INV-781453"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-150",
+      "companyName": "HyperScale E-Commerce",
+      "industry": "Retail",
+      "mrrUsd": 3100.0,
+      "annualContractValueUsd": 37200.0,
+      "tenureMonths": 24,
+      "contractType": "Monthly",
+      "supportTickets30d": 1,
+      "usageDeclinePct": 12.0,
+      "npsScore": 8,
+      "churnRiskScorePct": 18.4,
+      "riskTier": "LOW_RISK",
+      "clvUsd": 74400.0,
+      "primaryRiskDriver": "Normal Seasonal Fluctuation",
+      "prescribedRetentionPlaybook": "Product Adoption Newsletter & Feature Spotlight",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-835392"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-671412"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-539898"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-331148"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-571029"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 3100.0,
+          "status": "PAID",
+          "invoiceId": "INV-717889"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-188",
+      "companyName": "Zenith Media Studio",
+      "industry": "Digital Agencies",
+      "mrrUsd": 1850.0,
+      "annualContractValueUsd": 22200.0,
+      "tenureMonths": 4,
+      "contractType": "Monthly",
+      "supportTickets30d": 6,
+      "usageDeclinePct": 52.0,
+      "npsScore": 3,
+      "churnRiskScorePct": 89.1,
+      "riskTier": "CRITICAL",
+      "clvUsd": 7400.0,
+      "primaryRiskDriver": "High NPS Dissatisfaction & Low Daily Active Users",
+      "prescribedRetentionPlaybook": "Urgent Account Manager Call & 30-Day Billing Credit",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 1850.0,
+          "status": "FAILED",
+          "invoiceId": "INV-106814"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 1850.0,
+          "status": "PAID",
+          "invoiceId": "INV-895667"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 1850.0,
+          "status": "PAID",
+          "invoiceId": "INV-944962"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 1850.0,
+          "status": "PAID",
+          "invoiceId": "INV-267414"
+        }
+      ]
+    },
+    {
+      "customerId": "CUST-SaaS-210",
+      "companyName": "OmniRetail Logistics",
+      "industry": "Wholesale & Distribution",
+      "mrrUsd": 9400.0,
+      "annualContractValueUsd": 112800.0,
+      "tenureMonths": 29,
+      "contractType": "Annual",
+      "supportTickets30d": 3,
+      "usageDeclinePct": 2.5,
+      "npsScore": 9,
+      "churnRiskScorePct": 6.2,
+      "riskTier": "HEALTHY",
+      "clvUsd": 272600.0,
+      "primaryRiskDriver": "High Retention Anchor Account",
+      "prescribedRetentionPlaybook": "Invite to Customer Advisory Board & Beta Program",
+      "billingHistory": [
+        {
+          "month": "Month -0",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-832052"
+        },
+        {
+          "month": "Month -1",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-543143"
+        },
+        {
+          "month": "Month -2",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-456778"
+        },
+        {
+          "month": "Month -3",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-391369"
+        },
+        {
+          "month": "Month -4",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-263032"
+        },
+        {
+          "month": "Month -5",
+          "amountUsd": 9400.0,
+          "status": "PAID",
+          "invoiceId": "INV-325772"
+        }
+      ]
+    }
+  ]
+}
